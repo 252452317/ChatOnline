@@ -1,0 +1,53 @@
+{
+  "server": {
+    "ip": "127.0.0.1",
+    "port": 30000,
+    "auto_connect": false,
+    "servers": [
+      {
+        "name": "本地服务器",
+        "ip": "127.0.0.1",
+        "port": 30000
+      },
+      {
+        "name": "局域网服务器",
+        "ip": "192.168.1.100",
+        "port": 30000
+      }
+    ]
+  },
+  "ui": {
+    "window": {
+      "width": 1200,
+      "height": 800,
+      "min_width": 1000,
+      "min_height": 700,
+      "remember_position": true
+    },
+    "theme": {
+      "primary_color": "#007bff",
+      "background_color": "#f0f2f5",
+      "font_family": "Microsoft YaHei UI",
+      "font_size": 10
+    },
+    "notifications": {
+      "enabled": true,
+      "show_toast": true,
+      "toast_duration": 3,
+      "sound": false,
+      "minimize_to_tray": true
+    }
+  },
+  "chat": {
+    "max_history": 100,
+    "max_nickname_history": 10,
+    "auto_scroll": true,
+    "show_timestamp": true,
+    "time_format": "%Y-%m-%d %H:%M:%S"
+  },
+  "debug": {
+    "log_level": "INFO",
+    "save_logs": true,
+    "log_file": "logs/chat.log"
+  }
+}

@@ -1,0 +1,93 @@
+# ChatOnline Android 客户端项目配置
+# 使用 BeeWare (Briefcase) 构建
+
+[build-system]
+requires = ["briefcase>=0.3.0"]
+build-backend = "briefcase.platforms.android"
+
+[tool.briefcase]
+project_name = "ChatOnline"
+formal_name = "ChatOnline"
+description = "ChatOnline - 跨平台聊天室客户端"
+author = "ChatOnline Team"
+author_email = "contact@chatonline.example.com"
+url = "https://github.com/chatonline/chatonline"
+version = "2.0.0"
+license.file = "LICENSE"
+
+[tool.briefcase.app.chatonline_android]
+formal_name = "ChatOnline"
+description = "ChatOnline - 跨平台聊天室客户端"
+long_description = """
+ChatOnline 是一个现代化的、模块化的聊天室应用程序。
+支持群聊和私聊，实时显示在线用户列表。
+"""
+author = "ChatOnline Team"
+author_email = "contact@chatonline.example.com"
+url = "https://github.com/chatonline/chatonline"
+version = "2.0.0"
+license.file = "LICENSE"
+
+# 源代码目录
+source = "src/chatonline_android"
+
+# 主模块
+main_module = "chatonline_android"
+
+# 主函数
+main_function = "main"
+
+# 依赖项
+requires = [
+    "toga>=0.4.0",
+]
+
+test_requires = [
+    "pytest",
+    "pytest-asyncio",
+]
+
+[tool.briefcase.app.chatonline_android.android]
+# Android 特定配置
+build_gradle_dependencies = [
+    "com.android.support:appcompat-v7:28.0.0",
+    "com.android.support:design:28.0.0",
+]
+
+# 权限
+permission = [
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_NETWORK_STATE",
+]
+
+# Android 最低版本
+min_sdk = 24  # Android 7.0
+
+# 目标 SDK
+target_sdk = 33  # Android 13
+
+# 应用图标
+icon = "resources/chatonline"
+
+# 启动图
+splash = "resources/splash"
+
+[tool.briefcase.app.chatonline_android.iOS]
+# iOS 特定配置（可选）
+icon = "resources/chatonline"
+splash = "resources/splash"
+
+[tool.briefcase.app.chatonline_android.linux]
+# Linux 特定配置（可选）
+icon = "resources/chatonline"
+
+[tool.briefcase.app.chatonline_android.macOS]
+# macOS 特定配置（可选）
+icon = "resources/chatonline"
+
+[tool.briefcase.app.chatonline_android.windows]
+# Windows 特定配置（可选）
+icon = "resources/chatonline"
+
+[tool.briefcase.app.chatonline_android.web]
+# Web 特定配置（可选）

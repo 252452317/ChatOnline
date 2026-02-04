@@ -1,0 +1,81 @@
+# ChatOnline 服务器配置文件
+# 编辑此文件来自定义服务器设置
+
+# 服务器基本设置
+server:
+  # 监听地址 (0.0.0.0 表示监听所有接口)
+  host: "0.0.0.0"
+  
+  # 监听端口
+  port: 30000
+  
+  # 最大连接数
+  max_connections: 100
+  
+  # 连接队列大小
+  backlog: 10
+  
+  # 是否允许地址重用
+  reuse_address: true
+
+# 日志设置
+logging:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR
+  level: "INFO"
+  
+  # 日志文件路径 (相对于服务器启动目录)
+  log_file: "logs/server.log"
+  
+  # 是否同时输出到控制台
+  console_output: true
+  
+  # 日志格式
+  format: "[{timestamp}] [{level}] {message}"
+  
+  # 是否记录聊天记录
+  record_chat_history: true
+  
+  # 聊天记录文件路径
+  chat_history_file: "logs/chat_history.log"
+
+# 用户设置
+users:
+  # 最大昵称长度
+  max_nickname_length: 20
+  
+  # 最小昵称长度
+  min_nickname_length: 1
+  
+  # 是否允许昵称重复 (如果允许，会自动添加序号)
+  allow_duplicate_nickname: true
+  
+  # 是否启用用户认证
+  enable_auth: false
+
+# 消息设置
+messages:
+  # 最大消息长度
+  max_message_length: 2048
+  
+  # 是否过滤敏感词
+  filter_sensitive_words: false
+  
+  # 敏感词列表 (当 filter_sensitive_words 为 true 时生效)
+  sensitive_words: []
+  
+  # 是否启用消息广播
+  enable_broadcast: true
+
+# 高级设置
+advanced:
+  # 接收缓冲区大小 (字节)
+  recv_buffer_size: 4096
+  
+  # 套接字超时时间 (秒, 0表示无超时)
+  socket_timeout: 0
+  
+  # 是否启用心跳检测
+  enable_heartbeat: false
+  
+  # 心跳间隔 (秒)
+  heartbeat_interval: 30

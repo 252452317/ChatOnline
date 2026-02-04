@@ -1,0 +1,10 @@
+# ChatOnline Android 客户端依赖
+
+# BeeWare Toga - 跨平台 GUI 框架
+toga>=0.4.0
+
+# Briefcase - 用于打包 Android 应用
+briefcase>=0.3.15
+
+# 其他依赖
+# 注意：Android 版本不使用 PyQt6，而是使用 Toga

@@ -1,0 +1,99 @@
+# ChatOnline 客户端配置文件
+# 编辑此文件来自定义客户端设置
+
+# 连接设置
+connection:
+  # 服务器地址
+  server_host: "127.0.0.1"
+  
+  # 服务器端口
+  server_port: 30000
+  
+  # 连接超时时间 (秒)
+  connect_timeout: 10
+  
+  # 自动重连
+  auto_reconnect: false
+  
+  # 重连间隔 (秒)
+  reconnect_interval: 5
+
+# 用户设置
+user:
+  # 默认昵称 (空表示每次登录时输入)
+  default_nickname: ""
+  
+  # 保存历史昵称的最大数量
+  max_history_nicknames: 10
+  
+  # 记住登录状态
+  remember_login: true
+
+# 界面设置
+ui:
+  # 窗口标题
+  window_title: "ChatOnline 💬"
+  
+  # 窗口宽度
+  window_width: 1200
+  
+  # 窗口高度
+  window_height: 800
+  
+  # 最小窗口宽度
+  min_window_width: 800
+  
+  # 最小窗口高度
+  min_window_height: 500
+  
+  # 侧边栏宽度
+  sidebar_width: 250
+  
+  # 主题: default, dark, light
+  theme: "default"
+  
+  # 字体设置
+  font_family: "Microsoft YaHei UI"
+  font_size: 10
+  
+  # 是否显示时间戳
+  show_timestamp: true
+  
+  # 时间戳格式
+  timestamp_format: "%H:%M:%S"
+
+# 消息设置
+messages:
+  # 最大消息输入长度
+  max_input_length: 500
+  
+  # 是否启用回车发送
+  enter_to_send: true
+  
+  # 是否启用换行 (Shift+Enter)
+  shift_enter_to_newline: true
+  
+  # 是否显示系统消息
+  show_system_messages: true
+  
+  # 新消息提示音
+  notification_sound: false
+
+# 私聊设置
+private_chat:
+  # 双击用户开启私聊
+  double_click_to_chat: true
+  
+  # 是否显示私聊消息提示
+  show_private_notification: true
+
+# 高级设置
+advanced:
+  # 是否启用高DPI适配
+  high_dpi_scaling: true
+  
+  # 消息缓冲区大小
+  message_buffer_size: 1000
+  
+  # 是否启用调试模式
+  debug_mode: false

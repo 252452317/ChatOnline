@@ -1,0 +1,10 @@
+{
+  "ip": "127.0.0.1",
+  "port": 30000,
+  "max_connections": 10,
+  "log_file": "logs/server.log",
+  "log_level": "INFO",
+  "allow_duplicate_nickname": false,
+  "max_nickname_length": 10,
+  "welcome_message": "欢迎进入ChatOnline聊天室！"
+}
